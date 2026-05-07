@@ -1,0 +1,136 @@
+.dashboard_container {
+    padding: 30px;
+    background-color: #eaeded;
+    min-height: 100vh;
+}
+
+.dashboard_header {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+}
+
+.dashboard_header h1 {
+    font-size: 28px;
+    color: #131921;
+    font-weight: 700;
+}
+
+.dashboard_header p {
+    color: #565959;
+    font-size: 14px;
+}
+
+.orders_wrapper {
+    background-color: white;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.table_responsive {
+    overflow-x: auto;
+}
+
+.orders_table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+.orders_table th {
+    text-align: left;
+    background-color: #f7f7f7;
+    padding: 15px;
+    color: #555;
+    font-size: 14px;
+    border-bottom: 2px solid #ddd;
+}
+
+.orders_table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+    font-size: 14px;
+}
+
+.order_id {
+    font-family: monospace;
+    color: #007185;
+    font-weight: bold;
+}
+
+.address_info {
+    display: flex;
+    flex-direction: column;
+}
+
+.address_info strong {
+    color: #111;
+}
+
+.address_info span {
+    color: #565959;
+    font-size: 12px;
+}
+
+.status_badge {
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Status Colors */
+.Processing {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.Shipped {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+.Delivered {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status_dropdown {
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    background-color: #f0f2f2;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.status_dropdown:focus {
+    outline: none;
+    border-color: #e77600;
+    box-shadow: 0 0 3px rgba(228, 121, 17, 0.5);
+}
+
+.no_orders {
+    text-align: center;
+    padding: 40px;
+    color: #565959;
+    font-size: 18px;
+}
+
+@media screen and (max-width: 768px) {
+    .dashboard_container {
+        padding: 15px;
+    }
+
+    .dashboard_header h1 {
+        font-size: 22px;
+    }
+
+    .orders_table th, .orders_table td {
+        padding: 10px;
+        font-size: 12px;
+    }
+}

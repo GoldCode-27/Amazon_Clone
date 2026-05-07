@@ -1,0 +1,146 @@
+.container {
+    background-color: #eaeded;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+.orders__container {
+    background-color: #fff;
+    padding: 20px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.orders__container h2 {
+    border-bottom: 2px solid #febd69;
+    padding: 10px 20px 20px 20px;
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.orders__container img {
+    width: 200px !important;
+}
+
+.orders__container div {
+    height: auto !important;
+}
+
+.orders_list {
+    padding: 20px 0;
+}
+
+.order_item {
+    padding: 20px;
+    position: relative;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    background-color: white;
+}
+
+.order_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.order_date {
+    font-size: 12px;
+    color: #565959;
+    margin-top: 5px;
+}
+
+.order_status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.status_badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.Processing {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+}
+
+.Shipped {
+    background-color: #cce5ff;
+    color: #004085;
+    border: 1px solid #b8daff;
+}
+
+.InTransit {
+    background-color: #cce5ff;
+    color: #004085;
+    border: 1px solid #b8daff;
+}
+
+.Delivered {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.order_item hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+.order_item p {
+    font-weight: 600;
+    color: #565959;
+    margin-bottom: 20px;
+}
+
+.order_products {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media screen and (max-width: 992px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .orders__container {
+        padding: 15px;
+    }
+
+    .orders__container h2 {
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .order_item {
+        padding: 15px;
+    }
+
+    .order_item p {
+        font-size: 14px;
+        word-break: break-all;
+    }
+
+    .order_header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
